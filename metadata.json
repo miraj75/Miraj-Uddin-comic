@@ -1,0 +1,7 @@
+{
+  "name": "ComicTalk Creator",
+  "description": "Create conversational videos from text scripts with AI-generated visuals and voiceovers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
